@@ -1,0 +1,9 @@
+{
+  "name": "winvirt",
+  "productName": "WinVirt",
+  "version": "0.1.0",
+  "description": "A simple, open-source desktop manager for QEMU virtual machines.",
+  "main": "main.js",
+  "license": "MIT",
+  "private": true
+}
